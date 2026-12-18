@@ -1,0 +1,30 @@
+# 统一换行规范：默认文本入库 LF，Windows 脚本强制 CRLF
+* text=auto eol=lf
+
+# Windows 批处理 / PowerShell：必须 CRLF，否则 cmd.exe / 旧版 PowerShell 可能解析异常
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 源码 / 配置 / 文档 / 数据：LF
+*.c     text eol=lf
+*.h     text eol=lf
+*.S     text eol=lf
+*.s     text eol=lf
+*.def   text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.ini   text eol=lf
+*.txt   text eol=lf
+release/*.txt text eol=crlf
+*.json  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+
+# 二进制资源不做换行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.zip binary
+*.7z binary

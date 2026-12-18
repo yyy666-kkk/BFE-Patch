@@ -1,0 +1,60 @@
+{
+  "name": "恢复原版",
+  "description": "停用补丁、调度和服规。部署时从最早的本地配置备份恢复玩法键；没有备份则保留原文件。",
+  "config": {
+    "rules": {
+      "upstream_only": true
+    },
+    "modules": {
+      "dense_contact": {
+        "enabled": false
+      },
+      "driver_retry": {
+        "enabled": false
+      },
+      "grenades": {
+        "enabled": false
+      },
+      "support": {
+        "enabled": false
+      },
+      "vehicle_crew": {
+        "enabled": false
+      },
+      "autoboard": {
+        "enabled": false
+      },
+      "mortar_nerf": {
+        "enabled": false
+      },
+      "aircraft_anti_aa": {
+        "enabled": false
+      },
+      "dynamic_deploy": {
+        "enabled": false
+      },
+      "fixed_weapons": {
+        "enabled": false
+      },
+      "frontline_fix": {
+        "enabled": false
+      },
+      "stuck_recovery": {
+        "enabled": false
+      },
+      "vault_optimization": {
+        "enabled": false
+      }
+    },
+    "spot": {
+      "enable_auto_spot": false
+    },
+    "weapon_extensions": {},
+    "performance": {
+      "prefer_vcache_or_pcores": "off",
+      "spread_infantry_path_work": false,
+      "disable_power_throttling": false,
+      "high_precision_timer": false
+    }
+  }
+}

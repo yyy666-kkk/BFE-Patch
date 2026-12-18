@@ -1,0 +1,76 @@
+{
+  "name": "纯步兵清爽",
+  "description": "步兵争点，不出车、不占炮位，也不携带迫击炮。",
+  "config": {
+    "modules": {
+      "vehicle_crew": {
+        "enabled": false
+      },
+      "autoboard": {
+        "enabled": false
+      },
+      "mortar_nerf": {
+        "team_limit": 0,
+        "disable_auto_refill": true
+      },
+      "aircraft_anti_aa": {
+        "enabled": false
+      },
+      "dynamic_deploy": {
+        "enabled": false
+      },
+      "fixed_weapons": {
+        "enabled": false
+      },
+      "vault_optimization": {
+        "enabled": true
+      }
+    },
+    "rules": {
+      "banned_gadgets": "Mortar"
+    },
+    "mortar_enabled": false,
+    "vehicle_claims": {
+      "heavy_tank": 0,
+      "landship": 0,
+      "light_tank": 0,
+      "assault_tank": 0,
+      "artillery_truck": 0,
+      "assault_truck": 0,
+      "armored_car": 0,
+      "motorcycle": 0,
+      "ground_transport": 0,
+      "horse": 0,
+      "fighter": 0,
+      "attack_plane": 0,
+      "bomber": 0,
+      "heavy_bomber": 0,
+      "coastal_airship": 0,
+      "torpedo_boat": 0,
+      "landing_craft": 0,
+      "destroyer": 0,
+      "behemoth": 0,
+      "stationary_mg": 0,
+      "stationary_aa": 0,
+      "stationary_gun": 0
+    },
+    "mod_config": {
+      "AimErrorPercent": 120,
+      "bots_switches": {
+        "Vehicles": false,
+        "VehicleDeploy": false,
+        "VehicleDrive": false,
+        "Aircraft": false,
+        "AircraftCombat": false,
+        "Cavalry": false,
+        "Behemoths": false,
+        "WaterTransport": false,
+        "AutoBoard": false,
+        "Combat": true,
+        "Grenades": true,
+        "Mortars": false,
+        "Support": true
+      }
+    }
+  }
+}

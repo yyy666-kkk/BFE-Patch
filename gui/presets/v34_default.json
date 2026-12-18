@@ -1,0 +1,24 @@
+{
+  "name": "推荐全开（默认）",
+  "description": "步兵、载具和支援都上场。使用默认补丁与原版瞄准误差。",
+  "config": {
+    "mod_config": {
+      "AimErrorPercent": 100,
+      "bots_switches": {
+        "Vehicles": true,
+        "VehicleDeploy": true,
+        "VehicleDrive": true,
+        "Aircraft": true,
+        "AircraftCombat": true,
+        "Cavalry": true,
+        "Behemoths": true,
+        "WaterTransport": true,
+        "AutoBoard": true,
+        "Combat": true,
+        "Grenades": true,
+        "Mortars": true,
+        "Support": true
+      }
+    }
+  }
+}

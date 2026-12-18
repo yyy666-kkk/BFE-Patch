@@ -1,0 +1,54 @@
+{
+  "name": "靶场训练",
+  "description": "对手仍会还击：瞄准误差拉满，玩家只受四分之一伤害。",
+  "config": {
+    "rules": {
+      "player_damage_taken_percent": 25,
+      "shotgun_reaction_ms": 700,
+      "banned_gadgets": "Mortar"
+    },
+    "mortar_enabled": false,
+    "vehicle_claims": {
+      "heavy_tank": 0,
+      "landship": 0,
+      "light_tank": 0,
+      "assault_tank": 0,
+      "artillery_truck": 0,
+      "assault_truck": 0,
+      "armored_car": 0,
+      "motorcycle": 0,
+      "ground_transport": 0,
+      "horse": 0,
+      "fighter": 0,
+      "attack_plane": 0,
+      "bomber": 0,
+      "heavy_bomber": 0,
+      "coastal_airship": 0,
+      "torpedo_boat": 0,
+      "landing_craft": 0,
+      "destroyer": 0,
+      "behemoth": 0,
+      "stationary_mg": 0,
+      "stationary_aa": 0,
+      "stationary_gun": 0
+    },
+    "mod_config": {
+      "AimErrorPercent": 400,
+      "bots_switches": {
+        "Vehicles": false,
+        "VehicleDeploy": false,
+        "VehicleDrive": false,
+        "Aircraft": false,
+        "AircraftCombat": false,
+        "Cavalry": false,
+        "Behemoths": false,
+        "WaterTransport": false,
+        "AutoBoard": false,
+        "Combat": true,
+        "Grenades": true,
+        "Mortars": false,
+        "Support": true
+      }
+    }
+  }
+}

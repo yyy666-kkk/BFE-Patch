@@ -1,0 +1,12 @@
+﻿# 仅接受 HTTPS 前缀。{url} 会替换成由更新器构造的 GitHub 官方地址。
+# 默认先直连，再依次尝试镜像。-NoMirror 关闭镜像，-ForceMirror 强制用镜像获取列表和 ZIP。
+# 镜像返回的标签需要回到 GitHub 核实。仅有镜像可用时，请使用官方 ZIP 和校验文件离线更新。
+
+[api]
+https://gh-proxy.com/{url}
+https://ghfast.top/{url}
+
+[download]
+https://ghfast.top/{url}
+https://gh-proxy.com/{url}
+https://ghproxy.net/{url}

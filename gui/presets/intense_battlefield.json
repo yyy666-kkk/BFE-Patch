@@ -1,0 +1,64 @@
+{
+  "name": "高氛围烟雾混战",
+  "description": "85% 的步兵配装优先选择烟雾弹，烟幕遮挡 AI 视线。",
+  "config": {
+    "modules": {
+      "grenades": {
+        "max_distance_m": 50,
+        "cooldown_ticks": 15
+      },
+      "support": {
+        "search_radius_m": 18,
+        "cooldown_ticks": 240
+      },
+      "vehicle_crew": {
+        "max_seat_limit": 8
+      },
+      "fixed_weapons": {
+        "no_target_approach_m": 20,
+        "standby_hold_m": 20
+      },
+      "stuck_recovery": {
+        "sample_seconds": 0.45,
+        "total_stall_seconds": 1.25,
+        "obstruction_retry_ticks": 6,
+        "vault_fail_repath_ticks": 8
+      },
+      "vault_optimization": {
+        "low_motion_trigger_seconds": 0.25,
+        "success_cooldown_ticks": 34,
+        "probe_retry_ticks": 6
+      }
+    },
+    "spot": {
+      "spot_infantry_range_m": 225,
+      "spot_vehicle_range_m": 550,
+      "spot_aa_range_m": 650,
+      "spot_bot_cooldown_ms": 4500,
+      "spot_target_cooldown_ms": 6000
+    },
+    "rules": {
+      "smoke_sight": true,
+      "prefer_smoke_grenade": 85,
+      "prefer_antitank_gadgets": true
+    },
+    "mod_config": {
+      "AimErrorPercent": 120,
+      "bots_switches": {
+        "Vehicles": true,
+        "VehicleDeploy": true,
+        "VehicleDrive": true,
+        "Aircraft": true,
+        "AircraftCombat": true,
+        "Cavalry": true,
+        "Behemoths": true,
+        "WaterTransport": true,
+        "AutoBoard": true,
+        "Combat": true,
+        "Grenades": true,
+        "Mortars": true,
+        "Support": true
+      }
+    }
+  }
+}
