@@ -57,7 +57,7 @@
 
 [构建及打包](docs/BUILD-BFE.md) · [原生模块说明](docs/BFE-Patch原生测试.md) · [更新记录](docs/CHANGELOG.md) · [MIT 许可证](LICENSE)
 
-该项目会不定时进行更新，如果有任何建议和bug都欢迎发送
+该项目会不定时进行更新，如果有任何建议和bug都欢迎发送。
 
 请通过 [Issues](https://github.com/yyy666-kkk/BFE-Patch/issues) 提交版本、地图、操作步骤和脱敏报错。请勿上传账号、密码、许可缓存、完整备份和未经检查的日志。
 
